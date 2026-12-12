@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this collection in teaching, research or hiring, please cite it."
+title: "Awesome Agent Security: LLM, Agent and MCP Security"
+abstract: >-
+  A curated map of LLM/Agent security: prompt injection, tool poisoning, MCP, guardrails, privacy, benchmarks and red-team labs.
+authors:
+  - family-names: "Liang"
+    given-names: "Zhengtao"
+    alias: "Serennity007"
+    affiliation: "Beijing Institute of Technology"
+year: 2026
+version: "1.0.0"
+date-released: 2026-12-12
+url: "https://github.com/Serennity007/awesome-agent-security"
+repository-code: "https://github.com/Serennity007/awesome-agent-security"
+license: MIT

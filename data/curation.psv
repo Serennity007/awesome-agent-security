@@ -1,0 +1,66 @@
+repo|category|level|lang|note_zh|why_zh
+OWASP/www-project-top-10-for-large-language-model-applications|frameworks|core|en|OWASP LLM Top 10：Prompt Injection、数据泄露、过度代理等风险清单|安全面试第一张地图，逐条对照设计评审
+CryptoAILab/Awesome-LM-SSP|frameworks|core|en|大模型安全、隐私与对抗的论文/工具阅读列表|做研究或系统复习的入口
+corca-ai/awesome-llm-security|frameworks|core|en|LLM 安全工具、文档与项目合集|快速建立 LLM 安全全景
+scadastrangelove/awesome-ai-security-tools|frameworks|advanced|en|AI 安全与 AI 辅助安全工具大全|选型和竞品调研
+mitre-atlas/atlas-data|frameworks|core|en|MITRE ATLAS 攻击战术/技术数据|红队用例编号与威胁建模
+greshake/llm-security|injection|core|en|间接 Prompt Injection 的早期经典研究|理解“网页/文档也能下指令”
+llm-attacks/llm-attacks|injection|core|en|GCG 通用对抗后缀攻击的官方实现|理解 jailbreak 的优化视角
+verazuo/jailbreak_llms|injection|advanced|en|15k+ 真实 ChatGPT jailbreak prompt 数据集|做检测/分类器的数据源
+yueliu1999/Awesome-Jailbreak-on-LLMs|injection|advanced|en|LLM jailbreak 方法与论文合集|跟踪攻击演进
+patrickrchao/JailbreakingLLMs|injection|advanced|en|PAIR 自动越狱攻击实现|自动化红队
+cyberark/FuzzyAI|injection|advanced|en|自动化 LLM fuzzing 与越狱测试|把红队做成流水线
+protectai/rebuff|injection|advanced|en|Prompt Injection 检测器|输入侧防护原型
+deadbits/vigil-llm|injection|optional|en|Prompt injection / jailbreak 检测|检测思路参考
+centerforaisafety/HarmBench|bench|core|en|标准化自动红队与鲁棒拒答评测|红队指标与基线
+JailbreakBench/jailbreakbench|bench|advanced|en|可复现的 jailbreak 鲁棒性基准|对比防御效果
+ethz-spylab/agentdojo|bench|core|en|Agent 注入攻击/防御动态评测环境|Agent 安全必读 benchmark
+AI-secure/DecodingTrust|bench|advanced|en|GPT 模型可信度多维度评测|理解可信 AI 的评测维度
+microsoft/AI-Red-Teaming-Playground-Labs|bench|core|en|微软 AI 红队训练靶场与基础设施|动手做红队演练
+confident-ai/deepeval|bench|advanced|en|LLM 评估框架，可扩展安全/红队指标|把安全评测接进 CI
+openai/evals|bench|advanced|en|OpenAI 评估框架与 benchmark registry|评测工程化参考
+EleutherAI/lm-evaluation-harness|bench|advanced|en|标准 LLM few-shot 评测框架|模型能力/安全回归
+microsoft/PyRIT|agent|core|en|微软 AI 红队工具包，支持自动化多轮攻击|Agent 红队首选
+Tencent/AI-Infra-Guard|agent|core|zh|AI 红队平台：Agent/MCP/Skills/Infra 扫描|国内 AI 安全平台代表
+NVIDIA/SkillSpector|agent|advanced|en|AI Agent Skills 安全扫描器|检测恶意 Skill/提示注入
+snyk/agent-scan|agent|advanced|en|Agent、MCP Server 与 Skills 安全扫描|供应链/配置风险
+msoedov/agentic_security|agent|advanced|en|Agentic LLM 漏洞扫描与红队工具包|自动化攻击面覆盖
+ReversecLabs/damn-vulnerable-llm-agent|agent|core|en|故意有漏洞的 LLM Agent 靶场|练习工具/记忆/RAG 攻击
+Dicklesworthstone/destructive_command_guard|agent|advanced|en|阻止 AI Agent 执行破坏性 shell/git 命令|运行时防护
+PrismorSec/prismor|agent|advanced|en|Agent 运行时控制面：观察/审批/阻断工具调用|生产环境工具治理
+pipelab-org/pipelock|agent|advanced|en|MCP/Agent 出口防火墙|防数据外泄
+microsoft/agent-governance-toolkit|agent|advanced|en|Agent 治理：策略、零信任身份、沙箱|企业级 Agent 治理
+nearai/ironclaw|agent|optional|en|注重隐私与安全的 Agent OS|Agent 运行时安全设计
+NVIDIA-NeMo/Guardrails|guardrails|core|en|可编程护栏：输入/输出/对话流程控制|企业护栏必知
+guardrails-ai/guardrails|guardrails|core|en|给 LLM 加输入/输出校验|结构化护栏
+protectai/llm-guard|guardrails|core|en|LLM 交互安全工具包|输入输出防护
+meta-llama/PurpleLlama|guardrails|core|en|Llama 安全工具集与 CyberSecEval|开源安全评测/护栏
+superagent-ai/superagent|guardrails|advanced|en|保护 AI 应用免受注入、泄露与有害输出|托管式护栏
+promptfoo/promptfoo|guardrails|core|en|Prompt/Agent/RAG 测试与红队|CI 里跑安全回归
+confident-ai/deepteam|guardrails|advanced|en|LLM/Agent 红队框架|多攻击类型评测
+NVIDIA/garak|guardrails|core|en|LLM 漏洞扫描器，覆盖越狱/泄露/毒性|红队基线工具
+data-privacy-stack/presidio|privacy|core|en|PII 检测、脱敏与匿名化|数据合规
+OpenMined/PySyft|privacy|advanced|en|隐私保护的数据科学/联邦学习|隐私计算
+tensorflow/privacy|privacy|advanced|en|差分隐私训练库|DP-SGD
+google/differential-privacy|privacy|advanced|en|Google 差分隐私库|DP 工程实践
+IBM/differential-privacy-library|privacy|advanced|en|IBM diffprivlib|DP 算法参考
+Trusted-AI/AIF360|privacy|advanced|en|公平性指标与去偏算法|算法公平/合规
+Trusted-AI/adversarial-robustness-toolbox|privacy|advanced|en|对抗攻击/防御工具箱（ evasion/poisoning/extraction）|ML 安全基础
+unitaryai/detoxify|privacy|optional|en|毒性评论检测模型|内容安全
+protectai/modelscan|supply|core|en|检测模型序列化攻击（pickle 等）|模型供应链安全
+google/magika|supply|advanced|en|AI 文件类型检测|恶意文件/上传筛查
+safetensors/safetensors|supply|core|en|安全的张量存储格式|替代 pickle 的模型格式
+protectai/ai-exploits|supply|advanced|en|真实 AI/ML 漏洞利用与披露|理解真实攻击面
+google/security-research|supply|advanced|en|Google 安全公告与 PoC|跟踪真实漏洞
+cloudflare/security-audit-skill|ai4sec|core|en|给 coding agent 的多阶段安全审计 Skill|AI 辅助代码审计
+mukul975/Anthropic-Cybersecurity-Skills|ai4sec|advanced|en|817 个面向 AI Agent 的网络安全 Skills|AI 安全技能库
+beenuar/AiSOC|ai4sec|advanced|en|开源 AI 安全运营中心：告警融合/LLM triage|AI SOC 参考架构
+vercel-labs/deepsec|ai4sec|advanced|en|用 coding agent 做代码库漏洞挖掘|AI 代码安全
+0x4m4/hexstrike-ai|ai4sec|advanced|en|让 AI Agent 自动运行 150+ 安全工具的 MCP Server|进攻性 Agent 平台
+elder-plinius/T3MP3ST|ai4sec|optional|en|多 Agent 自主红队平台|红队自动化研究
+OWASP/CheatSheetSeries|ai4sec|advanced|en|OWASP 应用安全 Cheat Sheet|Web 安全基础
+OWASP/wstg|ai4sec|advanced|en|Web 安全测试指南|渗透测试流程
+OWASP/ASVS|ai4sec|advanced|en|应用安全验证标准|安全需求/验收
+apache/caldera|ai4sec|advanced|en|MITRE 对手模拟平台|红队编排
+redcanaryco/atomic-red-team|ai4sec|advanced|en|基于 ATT&CK 的原子化检测测试|蓝队/检测工程
+trailofbits/manticore|ai4sec|optional|en|符号执行工具|二进制/智能合约分析

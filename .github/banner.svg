@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" fill="none" role="img" aria-label="Awesome Agent Security">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#080b16"/>
+      <stop offset="1" stop-color="#120c1e"/>
+    </linearGradient>
+    <linearGradient id="title" x1="80" y1="120" x2="780" y2="210" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f8fbff"/>
+      <stop offset="0.5" stop-color="#ff9f9f"/>
+      <stop offset="1" stop-color="#8fe8ff"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="80" y1="0" x2="1120" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ff5c7a"/>
+      <stop offset="0.5" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#00d4ff"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientTransform="translate(150 40) rotate(35) scale(420 320)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ff5c7a" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#ff5c7a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientTransform="translate(1080 320) rotate(-140) scale(460 360)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8b5cf6" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#ffb3c0" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="340" fill="url(#bg)"/>
+  <rect width="1200" height="340" fill="url(#grid)"/>
+  <rect width="1200" height="340" fill="url(#glow1)"/>
+  <rect width="1200" height="340" fill="url(#glow2)"/>
+  <path d="M0 300 L1200 208" stroke="url(#accent)" stroke-opacity="0.2" stroke-width="1"/>
+  <path d="M0 312 L1200 220" stroke="url(#accent)" stroke-opacity="0.1" stroke-width="1"/>
+
+  <g font-family="'Segoe UI', 'Microsoft YaHei', Arial, sans-serif">
+    <g transform="translate(80 64)">
+      <rect x="0" y="0" width="230" height="30" rx="15" fill="#ff5c7a" fill-opacity="0.08"/>
+      <rect x="0.5" y="0.5" width="229" height="29" rx="14.5" stroke="#ff5c7a" stroke-opacity="0.4"/>
+      <circle cx="18" cy="15" r="4" fill="#ff5c7a"/>
+      <text x="32" y="20" fill="#ffc2cd" font-size="12" font-weight="600" letter-spacing="2.2">AGENT SECURITY · 2026</text>
+    </g>
+
+    <text x="80" y="168" fill="url(#title)" font-size="62" font-weight="800" letter-spacing="-1.6">Awesome Agent Security</text>
+
+    <text x="82" y="210" fill="#d3c7e5" font-size="19" font-weight="400" letter-spacing="0.3">Prompt Injection · MCP Security · Tool Poisoning · Guardrails · Red Teaming</text>
+
+    <g transform="translate(82 242)" font-size="12" font-weight="600">
+      <g>
+        <rect x="0" y="0" width="128" height="34" rx="8" fill="#ffffff" fill-opacity="0.04"/>
+        <rect x="0.5" y="0.5" width="127" height="33" rx="7.5" stroke="#ff9f9f" stroke-opacity="0.25"/>
+        <text x="15" y="22" fill="#ffc2cd">60+ REPOS</text>
+      </g>
+      <g transform="translate(140 0)">
+        <rect x="0" y="0" width="126" height="34" rx="8" fill="#ffffff" fill-opacity="0.04"/>
+        <rect x="0.5" y="0.5" width="125" height="33" rx="7.5" stroke="#b79cff" stroke-opacity="0.25"/>
+        <text x="15" y="22" fill="#d4c5ff">30+ PAPERS</text>
+      </g>
+      <g transform="translate(278 0)">
+        <rect x="0" y="0" width="112" height="34" rx="8" fill="#ffffff" fill-opacity="0.04"/>
+        <rect x="0.5" y="0.5" width="111" height="33" rx="7.5" stroke="#8fe8ff" stroke-opacity="0.25"/>
+        <text x="15" y="22" fill="#a9efff">8 CATEGORIES</text>
+      </g>
+      <g transform="translate(402 0)">
+        <rect x="0" y="0" width="150" height="34" rx="8" fill="#ffffff" fill-opacity="0.04"/>
+        <rect x="0.5" y="0.5" width="149" height="33" rx="7.5" stroke="#7effc4" stroke-opacity="0.22"/>
+        <text x="15" y="22" fill="#8fffd0">OWASP · MITRE · NIST</text>
+      </g>
+    </g>
+
+    <g transform="translate(80 306)" font-size="12" fill="#8b7fa3" font-family="'Cascadia Code', Consolas, monospace">
+      <text x="0" y="0">$ threat model → red team → defense in depth</text>
+    </g>
+
+    <g transform="translate(1030 290)">
+      <text x="0" y="0" fill="#5d5470" font-size="11" letter-spacing="1.4">MAINTAINED BY</text>
+      <text x="0" y="18" fill="#bdaed4" font-size="13" font-weight="600">Serennity007</text>
+    </g>
+  </g>
+</svg>
+
