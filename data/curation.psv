@@ -64,3 +64,4 @@ OWASP/ASVS|ai4sec|advanced|en|应用安全验证标准|安全需求/验收
 apache/caldera|ai4sec|advanced|en|MITRE 对手模拟平台|红队编排
 redcanaryco/atomic-red-team|ai4sec|advanced|en|基于 ATT&CK 的原子化检测测试|蓝队/检测工程
 trailofbits/manticore|ai4sec|optional|en|符号执行工具|二进制/智能合约分析
+ApatheticMioz/clawguard|agent|core|en|Zero-dependency static auditor for agent harness configs, MCP server definitions, and SKILL.md files; 19 rules derived from 2026 incidents; CI drift gating and SARIF output|Audits what the agent can reach on disk before any run; complements runtime scanners
